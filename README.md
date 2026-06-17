@@ -1,6 +1,6 @@
 # Test Project
 
-![Build Status](https://img.shields.io/badge/build-old-red)
+[![Python Tests](https://github.com/nhieee/jule_test_repo/actions/workflows/test.yml/badge.svg)](https://github.com/nhieee/jule_test_repo/actions/workflows/test.yml)
 
 A simple test project for CI/CD badge status tracking.
 
